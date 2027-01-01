@@ -1,5 +1,5 @@
-var C = 'masareef-v14-1';
-var ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+var C = 'masareef-v14-2';
+var ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png'];
 self.addEventListener('install', function(e){
   self.skipWaiting();
   e.waitUntil(caches.open(C).then(function(c){ return c.addAll(ASSETS); }).catch(function(){}));
